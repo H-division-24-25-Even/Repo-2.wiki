@@ -1,0 +1,3 @@
+Problem definition
+Design a car parking bot, which is a semi automatic machine which is able to park the car in the addressed floor and should be portable and user friendly
+1.2 . Design a car parking bot which is semi automatic machine which is able to park the car . The machine must not exceed 1kg of weight must give response under 5 seconds and the budget to make it should be under 4000 rupees and must work for 4 hours continuously
